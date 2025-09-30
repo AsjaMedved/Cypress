@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npx cypress run --record --key c9361249-ac10-40b7-b490-80765431f2fd"
   },
   "keywords": [],
   "author": "",
